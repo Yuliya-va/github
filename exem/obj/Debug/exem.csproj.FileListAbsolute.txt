@@ -1,0 +1,5 @@
+S:\453-ИСП\Васильева\exem\obj\Debug\exem.csproj.AssemblyReference.cache
+S:\453-ИСП\Васильева\exem\obj\Debug\exem.Form1.resources
+S:\453-ИСП\Васильева\exem\obj\Debug\exem.Properties.Resources.resources
+S:\453-ИСП\Васильева\exem\obj\Debug\exem.csproj.GenerateResource.cache
+S:\453-ИСП\Васильева\exem\obj\Debug\exem.csproj.CoreCompileInputs.cache
